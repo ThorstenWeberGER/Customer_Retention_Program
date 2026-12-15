@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="collaterals/travel_tide_logo.png" alt="Travel Tide Logo" style="max-height: 200px;">
-</p>
+![Customer retention program for Travel Tide: a Python scoring model sorts 5782 users into eight segments, each with its own perks. The banner shows the real users per customer group chart from the analysis.](docs/hero-banner.png)
 
 <h1 align="center">Customer Retention Program</h1>
 
