@@ -10,7 +10,7 @@ This **real life project** is about customer orientation and using big data to c
 
 ## Who the users are
 
-The analyst report describes the user base. 80% of users are female. The average user is around 43 years old and booked 2.5 trips in 2023. Half are married, and every third has one or more kids. A majority of 80% live spread across the USA, the rest in Canada. NY is the number one hometown, for 11% of users. [Read more](deliverables/Analyst_report.md)
+The analyst report describes the user base. 80% of users are female. The average user is around 43 years old and booked 2.8 trips in 2023. Half are married, and every third has one or more kids. A majority of 80% live spread across the USA, the rest in Canada. NY is the number one hometown, for 11% of users. [Read more](deliverables/Analyst_report.md)
 
 ## Project overview
 
