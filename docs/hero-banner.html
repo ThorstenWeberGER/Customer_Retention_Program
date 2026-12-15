@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>customer_retention_program hero banner</title>
+<!--
+  Source for docs/hero-banner.png. Regenerate with:
+      python docs/render_banner.py
+  (renders this file at 1200x420 CSS px, 2x scale -> 2400x840 PNG)
+
+  Message: a scoring model sorts 5782 Travel Tide users into eight segments,
+  and each segment gets its own perks. The right side is the project's real
+  chart (collaterals/travel_tide_user_groups.png, users per customer group),
+  not a mock-up.
+
+  Colours come from the Travel Tide logo (collaterals/travel_tide_logo.png):
+  ocean blue = the globe, light blue = the word "Tide", orange = the plane.
+-->
+<style>
+  :root {
+    --ground: #0a0f15;
+    --ink: #e6e9ef;
+    --ink-soft: #a3acbb;
+    --line: #253244;
+    --ocean: #2a7aa0;
+    --tide: #6dbad8;
+    --tide-soft: #c4e6f3;
+    --orange: #f7801c;
+    --orange-soft: #ffa75c;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 420px; }
+  body {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    background:
+      radial-gradient(640px 420px at 80% 46%, rgba(42,122,160,.34) 0%, rgba(42,122,160,0) 66%),
+      radial-gradient(420px 280px at 100% 100%, rgba(247,128,28,.16) 0%, rgba(247,128,28,0) 70%),
+      radial-gradient(520px 360px at 4% 8%, rgba(109,186,216,.08) 0%, rgba(109,186,216,0) 70%),
+      linear-gradient(135deg, #060a0f 0%, #0a0f15 55%, #0c1622 100%);
+  }
+  .banner {
+    width: 1200px; height: 420px; position: relative; overflow: hidden;
+    display: grid; grid-template-columns: 560px 1fr; align-items: center;
+    padding-left: 60px;
+  }
+  /* faint dot grid, like the dotted flight paths on a route map */
+  .banner::before {
+    content: ""; position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(109,186,216,.32) 1px, transparent 1.2px);
+    background-size: 24px 24px;
+    mask-image: linear-gradient(100deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 48%);
+    -webkit-mask-image: linear-gradient(100deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 48%);
+  }
+  .copy { position: relative; z-index: 2; max-width: 520px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 9px;
+    font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+    color: var(--tide);
+    background: rgba(42,122,160,.16);
+    border: 1px solid rgba(109,186,216,.42);
+    border-radius: 999px; padding: 7px 15px 7px 11px; margin-bottom: 18px;
+  }
+  .eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 9px var(--orange); }
+  h1 {
+    font-weight: 800; font-size: 60px; line-height: 1.0; letter-spacing: -1.8px;
+    color: #f5f8fb;
+  }
+  h1 span { color: var(--tide); }
+  .tagline { margin-top: 14px; font-size: 25px; line-height: 1.25; font-weight: 500; color: var(--ink); letter-spacing: -.2px; }
+  .tagline em { font-style: normal; color: var(--tide-soft); }
+  .sub { margin-top: 12px; font-size: 16px; line-height: 1.5; color: var(--ink-soft); max-width: 470px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
+  .chip {
+    font-family: "JetBrains Mono", Consolas, monospace; font-size: 12.5px; color: var(--ink);
+    border: 1px solid var(--line); background: rgba(16,24,34,.85);
+    border-radius: 6px; padding: 5px 9px;
+  }
+  .chip b { color: var(--orange-soft); font-weight: 600; }
+
+  .stage { position: relative; height: 420px; perspective: 1500px; z-index: 1; }
+  .page {
+    position: absolute; left: 6px; top: 74px; width: 540px;
+    transform: rotateY(-17deg) rotateX(5deg) rotateZ(-1deg);
+    transform-origin: 0% 50%;
+    border-radius: 8px; overflow: hidden;
+    background: #fff; padding: 14px 10px 6px 6px;
+    border: 1px solid rgba(255,255,255,.10);
+    box-shadow: 0 40px 90px rgba(0,0,0,.7), 0 0 70px rgba(42,122,160,.32);
+    mask-image: linear-gradient(180deg, #000 80%, rgba(0,0,0,0) 100%);
+    -webkit-mask-image: linear-gradient(180deg, #000 80%, rgba(0,0,0,0) 100%);
+  }
+  .page img { display: block; width: 100%; }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="copy">
+      <div class="eyebrow"><span class="dot"></span>Travel Tide segmentation</div>
+      <h1>Customer retention <span>program</span></h1>
+      <p class="tagline"><em>Eight segments</em>, each with <em>its own perks</em>.</p>
+      <p class="sub">A Python scoring model gives every user one score per segment and picks the highest. The data comes from a PostgreSQL model of 2023 bookings and sessions.</p>
+      <div class="chips">
+        <span class="chip"><b>5782</b> users scored</span>
+        <span class="chip"><b>8</b> segments</span>
+        <span class="chip"><b>8</b> perk sets</span>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="page"><img src="../collaterals/travel_tide_user_groups.png" alt=""></div>
+    </div>
+  </div>
+</body>
+</html>
