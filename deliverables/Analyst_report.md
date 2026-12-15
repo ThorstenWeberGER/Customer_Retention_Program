@@ -8,7 +8,7 @@
 
 ### The Average User
 
-Our users are female (80%) around 43 years old and booked 2.5 trips in 2023. Half is married, every third has one or more kids. Majority of 80% live spread across USA (rest in Canada) with NY being number one hometown for 11% of our users. They have booked about 3 trips with us in 2023. The overall cancelation rate is low.
+Our users are female (80%) around 43 years old and booked 2.8 trips in 2023. Half is married, every third has one or more kids. Majority of 80% live spread across USA (rest in Canada) with NY being number one hometown for 11% of our users. They have booked about 3 trips with us in 2023. The overall cancelation rate is low.
 
 <p align="left">
 <img src="../collaterals/travel_tide_avg_user.png" alt="Average user" style="max-height: 500px;">

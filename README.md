@@ -50,7 +50,7 @@ Because of this narrow focus, certain aspects of the TravelTide customer experie
 
 ## My takeaway
 
-A scoring model done manually, in the traditional way, **can lead to biased results**, because you select the distinguishing features yourself. So I am keen on applying **machine learning models** like k-means for the segmentation. This will be my next step in this project, and in becoming a Data Professional.
+A scoring model done manually, in the traditional way, **can lead to biased results**, because you select the distinguishing features yourself. A possible next step is to apply **machine learning models** such as k-means to the segmentation.
 
 I loved this project because I could use my broad marketing expertise, and I learned a lot.
 
@@ -82,5 +82,4 @@ I loved this project because I could use my broad marketing expertise, and I lea
 - Python (Numpy, Pandas, SciKitLearn, Seaborn, Matplotlib)
 - Google Colab, DBeaver, VS Code
 - GitHub
-- Tableau (t.b.d.)
 </details>
